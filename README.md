@@ -1,29 +1,37 @@
-# Hi there, I'm [Behzad Bagheri Behrooz](https://www.kaggle.com/behzadb) 👨‍💻
+# Behzad Bagheri Behrooz
 
-As a highly skilled machine learning engineer and software engineer, I have extensive experience working on enterprise software projects and cutting-edge research projects in natural language processing. My passion for machine learning drives me to constantly seek out new challenges and opportunities to innovate in this exciting field. I am eager to bring my skills and expertise to companies and projects and contribute to them success.
+**Senior Machine Learning Engineer · Healthcare AI · Medical NLP**
 
-## Skills
+[Portfolio](https://behzadbb.github.io/) · [LinkedIn](https://www.linkedin.com/in/behzad-b/) · [Kaggle](https://www.kaggle.com/behzadb) · [CV (PDF)](https://behzadbb.github.io/assets/Behzad-Bagheri-Behrooz-CV.pdf) · [Email](mailto:b.bagheribehrooz@gmail.com)
 
-- Machine Learning
-- Natural Language Processing
-- Python
-- Software Engineering
-- C#
-- Database (SQL, Mongo, Oracle)
+At **Eastern Pharmaceutical Group**, I build tools to help reviewers find the scientific evidence behind a claim. I processed millions of pharmaceutical articles and books and built a [retrieval-augmented generation (RAG) system](https://behzadbb.github.io/work/pharmaceutical-evidence-rag/) that uses relevant passages to draft evidence packages for regulatory review.
 
-## Experience
+I also build AI agents with LangChain. I’m especially interested in helping reviewers trace each claim to a source passage and spot when a summary overstates what a study found.
 
-### Roham (Data Engineer & Software Engineer) 📅 2020-2022
-### Tejarat-no Insurance (Machine Learning Engineer) 📅 2019-2021
-### NLP Laboratory (AI Researcher) 📅 2018-2021
-### Rastin Afzar (Full Stack Developer) 📅 2019-2019
-### Rahyab Telecom (Software Engineer) 📅 2018-2019
-#### Asia Vacuum (Software Engineer) 📅 2013-2016
-#### Freelancer (Web Developer) 📅 2009-2012
+## Selected repositories
 
-## Education
+| Project | What the code does |
+| --- | --- |
+| [PubMed Central article processing](https://github.com/behzadbb/PMC) | Extracts article metadata, abstracts and full-text sections from HTML and XML and exports them to JSON using a shared Pydantic model. |
+| [Persian sentiment classification](https://github.com/behzadbb/Persian-Sentiment-Analysis-Text-Classification/blob/master/main1.py) | Prepares Persian text and compares classifiers including Naive Bayes, logistic regression and support vector machines. |
+| [Fine-tuning BERT](https://github.com/behzadbb/Transformers/blob/main/TrainerApi.ipynb) | Uses the Hugging Face Trainer API to fine-tune BERT on pairs of sentences and predict whether they express the same meaning. |
 
-- Master Degree, Artificial Intelligence, Science and Research Branch Tehran, 2019
+## Earlier work
 
-## Contact Me
-Feel free to reach out to me at [b.bagheribehrooz@gmail.com].
+At the University of Tehran’s NLP Laboratory, I studied [aspect-based sentiment analysis in Persian](https://behzadbb.github.io/work/persian-sentiment-analysis/). A customer can praise a meal and criticize the delivery in the same sentence. My research focused on matching each opinion to the right part of the experience.
+
+At Tejaratno Insurance, I developed [health insurance software and API management tools](https://behzadbb.github.io/work/health-insurance-software/) and built models for fraud detection and sales forecasting. As co-founder and technical lead at Rohham, I led a team that built tools to detect fraud in insurance claims.
+
+<details>
+<summary>Technical skills and education</summary>
+
+- **Machine learning and NLP** · Python, PyTorch, TensorFlow, Hugging Face Transformers, LangChain, spaCy
+- **Search and data** · Elasticsearch, SQL, MongoDB, Redis
+- **Software engineering** · C#, ASP.NET, REST APIs, Git, CI/CD
+- **Education** · Master’s in Artificial Intelligence (2019) and bachelor’s in Computer Software Engineering (2014) from Islamic Azad University
+
+</details>
+
+## Get in touch
+
+I’m based in Tehran and work remotely with a team in Sydney. I’d love to [connect on LinkedIn](https://www.linkedin.com/in/behzad-b/) with engineers and researchers working on medical NLP or agentic AI in healthcare, especially in the Netherlands and across Europe.
